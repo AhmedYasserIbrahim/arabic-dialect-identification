@@ -1,0 +1,7 @@
+*.tsv
+*.zip
+Model/
+marbert-*/
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
